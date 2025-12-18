@@ -6,9 +6,7 @@
 
 .card__description {
     font-weight: 600;
-    display: flex;
-    align-items: center;
-    flex-direction: column;
+    
 }
 
 .card-completed {
@@ -17,7 +15,7 @@
     gap: 10px;
     box-shadow: 0 0 15px 5px rgb(148, 242, 148);
     height: 45vh;
-    width: 30vw;
+    width: 60vw;
     justify-content: center;
     color: rgb(0, 0, 0);
     transition: 0.7s;
@@ -30,7 +28,7 @@
     gap: 10px;
     box-shadow: 0 0 15px 5px rgb(255, 242, 158);
     height: 45vh;
-    width: 30vw;
+    width: 60vw;
     justify-content: center;
     color: rgb(0, 0, 0);
     transition: 0.7s;
@@ -42,7 +40,7 @@
     gap: 10px;
     box-shadow: 0 0 15px 5px rgb(255, 145, 162);
     height: 45vh;
-    width: 30vw;
+    width: 60vw;
     justify-content: center;
     color: rgb(0, 0, 0);
     transition: 0.7s;

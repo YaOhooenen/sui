@@ -19,7 +19,7 @@
 .roadmap {
   margin-top: 100px;
   display: flex;
-  flex-direction: row;
+  flex-direction: column;
   gap: 100px;
   margin-bottom: 100px;
 }
